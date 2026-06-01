@@ -1,0 +1,27 @@
+# Local indexes
+.codegraph/
+
+# Keil / MDK build output
+MDK-ARM/opp_rtos_stm32/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.htm
+*.lnp
+*.dep
+*.lst
+
+# Keil user/session files
+*.uvguix.*
+JLinkLog.txt
+EventRecorderStub.scvd
+
+# Editor logs and lock files
+*.log
+*.log.lock
+
